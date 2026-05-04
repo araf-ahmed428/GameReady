@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameReady | Join a Squad</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="business.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a
+          class="navbar-brand"
+          href="index.html"
+          style="color: var(--primary-color) !important"
+          >GAMEREADY</a
+        >
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+          <a class="nav-link active" href="business.html">Join Squad</a>
+        </div>
+      </div>
+    </nav>
+
+    <header class="py-5 bg-light text-center border-bottom">
+      <div class="container py-4">
+        <h1 class="display-3 fw-bold">
+          CLAIM YOUR
+          <span style="color: var(--primary-color)">ROSTER SPOT</span>
+        </h1>
+        <p class="lead">
+          Register your details below to be matched with local squads based on
+          your skill level and availability.
+        </p>
+      </div>
+    </header>
+
+    <main class="container py-5">
+      <div class="row g-5">
+        <div class="col-md-7">
+          <div
+            class="p-4 bg-white shadow rounded-4 border-top border-5"
+            style="border-color: var(--accent-color) !important"
+          >
+            <h2 class="h3 mb-4">Player Registration Form</h2>
+            <form>
+              <div class="row mb-3">
+                <div class="col">
+                  <label for="firstName" class="form-label">First Name</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="firstName"
+                    required
+                  />
+                </div>
+                <div class="col">
+                  <label for="lastName" class="form-label">Last Name</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="lastName"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="sportType" class="form-label">Primary Sport</label>
+                <select class="form-select" id="sportType">
+                  <option selected>Basketball</option>
+                  <option value="1">Soccer</option>
+                  <option value="2">Tennis</option>
+                  <option value="3">Volleyball</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label for="skillLevel" class="form-label">Skill Level</label>
+                <div class="d-flex gap-3">
+                  <div class="form-check">
+                    <input
+                      class="form-check-input"
+                      type="radio"
+                      name="skill"
+                      id="beginner"
+                      checked
+                    />
+                    <label class="form-check-label" for="beginner"
+                      >Beginner</label
+                    >
+                  </div>
+                  <div class="form-check">
+                    <input
+                      class="form-check-input"
+                      type="radio"
+                      name="skill"
+                      id="intermediate"
+                    />
+                    <label class="form-check-label" for="intermediate"
+                      >Intermediate</label
+                    >
+                  </div>
+                  <div class="form-check">
+                    <input
+                      class="form-check-input"
+                      type="radio"
+                      name="skill"
+                      id="advanced"
+                    />
+                    <label class="form-check-label" for="advanced"
+                      >Advanced</label
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="mb-4">
+                <label for="availability" class="form-label"
+                  >Typical Availability</label
+                >
+                <textarea
+                  class="form-control"
+                  id="availability"
+                  rows="3"
+                  placeholder="e.g., Weekday evenings after 6 PM"
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-orange btn-lg w-100">
+                JOIN THE ROSTER
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-md-5">
+          <div class="mb-5">
+            <h2 class="h3 mb-4" style="color: var(--accent-color)">
+              Squad Policies
+            </h2>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item bg-transparent">
+                <strong>No-Show Policy:</strong> Three missed games results in
+                account suspension.
+              </li>
+              <li class="list-group-item bg-transparent">
+                <strong>Fair Play:</strong> We maintain a zero-tolerance policy
+                for unsportsmanlike conduct.
+              </li>
+              <li class="list-group-item bg-transparent">
+                <strong>Age Requirement:</strong> All squad members must be 18+
+                or have parental consent.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-auto">
+      <div class="container text-center">
+        <p class="mb-0">
+          © 2026 GameReady | Business Technology Early College High School |
+          contact@gameready.com
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
